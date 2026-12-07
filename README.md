@@ -2,7 +2,7 @@
 
 **An interactive dashboard of City of Seattle hourly pay, built on the city's live open data**
 
-[Live demo](https://seattle-wage-atlas.sami-ahmady-4595.chatgpt.site/) · [Portfolio](https://sami128.github.io)
+[Live demo](https://seattle-wage-atlas.sami-ahmady.workers.dev/) · [Portfolio](https://sami128.github.io)
 
 ## Problem
 
@@ -24,15 +24,17 @@ The result is a working public dashboard on live city data, not a static report.
 
 | Evidence | What it shows |
 | --- | --- |
-| Working application | [Live demo](https://seattle-wage-atlas.sami-ahmady-4595.chatgpt.site/) open to anyone with no sign-in |
+| Working application | [Live demo](https://seattle-wage-atlas.sami-ahmady.workers.dev/) open to anyone with no sign-in |
 | Live data | 14,534 pay entries across 41 departments and 1,207 job titles, from the city file last updated November 23, 2026 |
 | Headline finding | Among 17 larger departments, median hourly rates run from $34.32 (Parks and Recreation) to $76.62 (Information Technology), a 2.2× difference |
 | Automated tests | 23 tests pass, covering the statistics, the data checks and the update schedule |
 | Data integrity | A partial or mismatched download is never shown; the page reports the failure and offers a retry instead |
 | Privacy | Employee names are never requested from the city's API |
-| Speed | The data route answered in about 1.3 seconds in two of three checks, with a slower first call of 8.6 seconds |
+| Speed | The data route answered in 1.4 to 2.9 seconds in three checks, fetching and checking the city's data each time |
 
 ![Dashboard headline with the live data strip and update times](docs/02-desktop-headline.png)
+
+![Filters, summary cards and the four ways to explore](docs/09-desktop-cards.png)
 
 ![Comparing departments and the most common job titles](docs/03-desktop-compare-departments.png)
 

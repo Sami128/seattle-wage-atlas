@@ -47,9 +47,9 @@ export default function ViewNavigation() {
 
     if (!reducedMotion && typeof panel.animate === "function") {
       arrival.current = panel.animate([
-        { backgroundColor: "#edf4e1", borderColor: "#61844e", boxShadow: "0 0 0 4px #d3e2c2", offset: 0 },
-        { backgroundColor: "#edf4e1", borderColor: "#61844e", boxShadow: "0 0 0 4px #d3e2c2", offset: 0.35 },
-        { backgroundColor: "#fdfdf9", borderColor: "#92ab81", boxShadow: "0 0 0 1px #cdddc0", offset: 1 },
+        { backgroundColor: "#eaf1fe", borderColor: "#2e6eed", boxShadow: "0 0 0 4px #c9ddff", offset: 0 },
+        { backgroundColor: "#eaf1fe", borderColor: "#2e6eed", boxShadow: "0 0 0 4px #c9ddff", offset: 0.35 },
+        { backgroundColor: "#fcfdff", borderColor: "#6da0ff", boxShadow: "0 0 0 1px #d2d7e0", offset: 1 },
       ], { duration: 2800, easing: "ease-out" });
     }
   }, []);

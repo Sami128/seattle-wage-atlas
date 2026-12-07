@@ -5,8 +5,8 @@
   flex-direction: column;
 }
 .welcome-masthead { flex: none; }
-.welcome-source { font-size: 12px; text-decoration: none; color: #627363; padding: 10px 0 10px 16px; }
-.welcome-source:hover { color: #214b38; }
+.welcome-source { font-size: 12px; text-decoration: none; color: #696e76; padding: 10px 0 10px 16px; }
+.welcome-source:hover { color: #163c87; }
 .welcome-source span { margin-left: 8px; }
 .welcome-story {
   position: relative;
@@ -20,37 +20,37 @@
 .welcome-copy { position: relative; z-index: 1; }
 .welcome-copy .eyebrow { margin-bottom: 25px; }
 .welcome-copy h1 { font-size: clamp(48px, 6.2vw, 86px); line-height: 1.06; letter-spacing: -.045em; }
-.welcome-copy h1 em { color: #39644a; background: none; padding: 0; border-radius: 0; }
-.welcome-description { max-width: 440px; font-size: 15px; line-height: 1.8; color: #5b6f5f; margin: 26px 0 30px; }
+.welcome-copy h1 em { color: #2754ab; background: none; padding: 0; border-radius: 0; }
+.welcome-description { max-width: 440px; font-size: 15px; line-height: 1.8; color: #656971; margin: 26px 0 30px; }
 .welcome-enter {
   display: inline-flex;
   align-items: center;
   gap: 38px;
   min-height: 54px;
   padding: 16px 23px;
-  border: 1px solid #2d513a;
+  border: 1px solid #1d438e;
   border-radius: 6px;
-  background: #2d513a;
-  color: #f4f7ee;
+  background: #1d438e;
+  color: #f1f6ff;
   font-size: 14px;
   text-decoration: none;
-  box-shadow: 0 4px 12px #213b2510;
+  box-shadow: 0 4px 12px #0f2f6e10;
   transition: background-color 160ms ease, box-shadow 160ms ease;
 }
 .welcome-enter span { font-size: 19px; line-height: 1; transition: transform 160ms ease; }
-.welcome-enter:hover { background: #3b6246; box-shadow: 0 6px 16px #213b251a; }
+.welcome-enter:hover { background: #2652a8; box-shadow: 0 6px 16px #0f2f6e1a; }
 .welcome-enter:hover span { transform: translateX(4px); }
-.welcome-enter:active { background: #23432e; }
-.welcome-assurance { color: #718165; font-size: 10px; margin: 15px 0 0; line-height: 1.6; }
+.welcome-enter:active { background: #143679; }
+.welcome-assurance { color: #587ab9; font-size: 10px; margin: 15px 0 0; line-height: 1.6; }
 .welcome-assurance span { margin: 0 7px; }
 .welcome-landmark { position: relative; display: grid; place-items: center; align-self: stretch; min-height: 390px; pointer-events: none; }
 .welcome-needle { position: relative; width: 100%; height: 100%; min-height: 390px; max-height: 550px; background: url('/seattle-space-needle-transparent.png') center / contain no-repeat; opacity: .72; }
-.welcome-landmark > span { position: absolute; bottom: -7px; color: #8a9a7b; font: 9px monospace; letter-spacing: 2px; }
-.welcome-bottom { padding: 22px 0 30px; border-top: 1px solid #d9dfd5; }
-.welcome-bottom > p { color: #65765e; font-size: 11px; margin: 0 0 20px; }
+.welcome-landmark > span { position: absolute; bottom: -7px; color: #6e93d8; font: 9px monospace; letter-spacing: 2px; }
+.welcome-bottom { padding: 22px 0 30px; border-top: 1px solid #d8dde6; }
+.welcome-bottom > p { color: #6c7078; font-size: 11px; margin: 0 0 20px; }
 .welcome-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; }
-.welcome-steps li { display: flex; gap: 12px; align-items: baseline; color: #52694c; font-size: 12px; line-height: 1.6; }
-.welcome-steps span { color: #8a9b7b; font: 10px monospace; }
+.welcome-steps li { display: flex; gap: 12px; align-items: baseline; color: #3a5fa6; font-size: 12px; line-height: 1.6; }
+.welcome-steps span { color: #6d94db; font: 10px monospace; }
 
 /* Native links preserve Back, keyboard navigation, and open-in-new-tab. */
 @view-transition { navigation: auto; }
@@ -119,3 +119,53 @@
 .welcome-enter:disabled{cursor:wait;opacity:.85}
 .welcome-enter:disabled::before{animation-play-state:paused}
 .welcome-load-error{max-width:360px;color:#8b4938;font-size:12px;line-height:1.7;margin:12px 0 0}
+
+/* Professional refresh: type, cards and artwork. Loaded last, so these rules
+   refine the base styles in globals.css and above without replacing them. */
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f5f7fb; color: #1c2434; -webkit-font-smoothing: antialiased; }
+.eyebrow, .source-badge, .rank-row strong, .rank-row small, .hist-column > span, .welcome-steps span, .analysis-moves > a > span { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+
+/* Headings carry more weight; supporting text is large enough to read. */
+h1 { font-weight: 650; letter-spacing: -0.035em; color: #131a2a; }
+.panel h2, .explore-heading h2, .method-heading h2 { font-weight: 620; letter-spacing: -0.02em; color: #131a2a; }
+.eyebrow { font-size: 11px; }
+.hero-description { color: #414b5e; }
+.hero-note, .source-line, footer { font-size: 12px; }
+.panel-heading p:not(.eyebrow), .explore-heading > p { font-size: 13px; }
+.rank-row, .chart-grid .rank-row { font-size: 13px; }
+.rank-row strong { font-size: 13px; }
+.rank-row small { font-size: 11px; }
+.hist-label, .hist-axis, .hist-column > span { font-size: 11px; }
+.insight-note { font-size: 13px; border-radius: 12px; padding: 16px 18px; }
+.method-columns h3 { font-size: 15px; font-weight: 600; }
+.method-columns p { font-size: 13px; color: #4d5567; }
+.filters label, .cross-controls label { font-size: 12px; }
+.filters select, .cross-controls select { font-size: 13px; border-radius: 8px; background: #ffffff; }
+
+/* Cards: one surface style for stats, charts, filters and shortcuts. */
+.stats, .quality-grid { gap: 16px; border: 0; border-radius: 0; background: none; }
+.stats > div, .quality-grid > div, .stats > div:nth-child(n), .quality-grid > div:nth-child(n) { border: 1px solid #e3e7ef; border-radius: 16px; background: #ffffff; box-shadow: 0 1px 2px #1018280a, 0 10px 28px #1018280d; }
+.stats > div { padding: 24px 24px 22px; }
+.stats span, .stats small, .quality-grid span { font-size: 12px; color: #5b6475; }
+.stats strong { font-size: 34px; font-weight: 650; letter-spacing: -0.03em; color: #131a2a; }
+.quality-grid strong { font-weight: 650; color: #131a2a; }
+.panel, .filters { border: 1px solid #e3e7ef; border-radius: 18px; background: #ffffff; box-shadow: 0 1px 2px #1018280a, 0 12px 32px #1018280d; }
+.filters { padding: 20px 22px; }
+.chart-grid .panel.is-selected-view { border-color: #5b8def; box-shadow: 0 0 0 3px #dbe7ff, 0 12px 32px #1018280d; }
+.analysis-moves { gap: 14px; margin: 0 0 28px; }
+.analysis-moves > a { padding: 18px 16px; border: 1px solid #e3e7ef; border-radius: 14px; background: #ffffff; box-shadow: 0 1px 2px #1018280a, 0 6px 18px #1018280a; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.analysis-moves > a:hover { transform: translateY(-2px); border-color: #a9c4f8; background: #ffffff; box-shadow: 0 1px 2px #1018280a, 0 12px 26px #1c4fb81f; }
+.analysis-moves strong { font-size: 14px; font-weight: 600; color: #131a2a; }
+.analysis-moves small { font-size: 12px; color: #5b6475; }
+
+/* Buttons and the live strip. */
+.explore-button, .welcome-enter { border-radius: 10px; font-weight: 600; box-shadow: 0 1px 2px #0f2f6e33, 0 8px 20px #1d438e2e; }
+.explore-button { font-size: 14px; padding: 13px 20px; }
+.ticker-bar { border-radius: 12px; }
+
+/* The Space Needle artwork was painted sage green; shift it to the blue palette. */
+.landmark-art, .welcome-needle { filter: hue-rotate(118deg) saturate(1.25); opacity: .85; }
+
+@media (max-width: 900px) { .stats > div:nth-child(n), .quality-grid > div:nth-child(n) { border: 1px solid #e3e7ef; } .analysis-moves { gap: 10px; } }
+@media (max-width: 560px) { .stats, .quality-grid { gap: 10px; } .stats > div { padding: 18px 16px; } .stats strong { font-size: 26px; } .panel, .filters { border-radius: 14px; } }
+@media (prefers-reduced-motion: reduce) { .analysis-moves > a { transition: none; } .analysis-moves > a:hover { transform: none; } }
