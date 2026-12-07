@@ -1,0 +1,694 @@
+{
+  "dataset": "2khk-5ukd",
+  "sourceUpdatedAt": "2026-08-24T15:52:25.000Z",
+  "retrievedAt": "2026-09-23T12:28:26.999Z",
+  "fields": [
+    {
+      "name": "department",
+      "type": "text",
+      "included": true
+    },
+    {
+      "name": "last_name",
+      "type": "text",
+      "included": false
+    },
+    {
+      "name": "first_name",
+      "type": "text",
+      "included": false
+    },
+    {
+      "name": "job_title",
+      "type": "text",
+      "included": true
+    },
+    {
+      "name": "hourly_rate",
+      "type": "number",
+      "included": true
+    }
+  ],
+  "quality": {
+    "sourceRows": 14823,
+    "validRows": 14823,
+    "missingDepartment": 0,
+    "missingTitle": 0,
+    "missingRate": 0,
+    "invalidRate": 0,
+    "nonPositiveRate": 0,
+    "trimmedLabels": 0,
+    "combinations": 4406,
+    "repeatedCombinations": 10417,
+    "departments": 41,
+    "titles": 1200,
+    "singletonTitles": 380
+  },
+  "citywide": {
+    "count": 14823,
+    "median": 55.06,
+    "mean": 56.613402819942074,
+    "q1": 40.37,
+    "q3": 72.61,
+    "min": 21.51,
+    "max": 186.65
+  },
+  "headline": {
+    "high": {
+      "name": "Information Technology",
+      "count": 570,
+      "median": 76.565,
+      "mean": 75.98110526315786,
+      "q1": 72.11,
+      "q3": 82.0325,
+      "min": 22.48,
+      "max": 160.45
+    },
+    "low": {
+      "name": "Parks and Recreation Department",
+      "count": 2237,
+      "median": 33.47,
+      "mean": 37.127460885114,
+      "q1": 26.92,
+      "q3": 42.22,
+      "min": 21.51,
+      "max": 119.17
+    },
+    "ratio": 2.287570959067822,
+    "departmentCount": 17
+  },
+  "departments": [
+    {
+      "name": "Police Relief and Pension",
+      "count": 4,
+      "median": 84.83,
+      "mean": 89.07000000000001,
+      "q1": 84.83,
+      "q3": 89.07,
+      "min": 84.83,
+      "max": 101.79
+    },
+    {
+      "name": "Mayor's Office",
+      "count": 38,
+      "median": 82,
+      "mean": 83.31789473684209,
+      "q1": 70.4575,
+      "q3": 99.6975,
+      "min": 22.48,
+      "max": 130.93
+    },
+    {
+      "name": "Intergovernmental Relations",
+      "count": 9,
+      "median": 80.56,
+      "mean": 79.91444444444444,
+      "q1": 76.72,
+      "q3": 84.39,
+      "min": 55.19,
+      "max": 93.43
+    },
+    {
+      "name": "Information Technology",
+      "count": 570,
+      "median": 76.565,
+      "mean": 75.98110526315786,
+      "q1": 72.11,
+      "q3": 82.0325,
+      "min": 22.48,
+      "max": 160.45
+    },
+    {
+      "name": "Seattle Police Department",
+      "count": 1650,
+      "median": 76.09,
+      "mean": 68.75461212121208,
+      "q1": 55.8175,
+      "q3": 76.82,
+      "min": 22.48,
+      "max": 153.7
+    },
+    {
+      "name": "Economic and Revenue Forecasts",
+      "count": 2,
+      "median": 74.45,
+      "mean": 74.45,
+      "q1": 67.795,
+      "q3": 81.105,
+      "min": 61.14,
+      "max": 87.76
+    },
+    {
+      "name": "City Budget Office",
+      "count": 36,
+      "median": 74.06,
+      "mean": 77.36194444444446,
+      "q1": 70.42,
+      "q3": 84.69500000000001,
+      "min": 48.31,
+      "max": 116.07
+    },
+    {
+      "name": "Law Department",
+      "count": 207,
+      "median": 70.81,
+      "mean": 68.18323671497585,
+      "q1": 49.25,
+      "q3": 88.34,
+      "min": 22.56,
+      "max": 111.39
+    },
+    {
+      "name": "City Auditor's Office",
+      "count": 7,
+      "median": 70.8,
+      "mean": 76.81857142857143,
+      "q1": 68.25,
+      "q3": 87.435,
+      "min": 60.75,
+      "max": 94.81
+    },
+    {
+      "name": "Ethics and Elections Commissions",
+      "count": 12,
+      "median": 69.4,
+      "mean": 66.14666666666668,
+      "q1": 52.519999999999996,
+      "q3": 74.29,
+      "min": 43.86,
+      "max": 107.26
+    },
+    {
+      "name": "Seattle City Light",
+      "count": 1844,
+      "median": 68.9,
+      "mean": 66.53074837310194,
+      "q1": 51.12,
+      "q3": 79.13,
+      "min": 21.78,
+      "max": 186.65
+    },
+    {
+      "name": "Planning and Community Office",
+      "count": 55,
+      "median": 67.34,
+      "mean": 64.4109090909091,
+      "q1": 57.31,
+      "q3": 70.45500000000001,
+      "min": 22.56,
+      "max": 114.87
+    },
+    {
+      "name": "Emergency Management Office",
+      "count": 16,
+      "median": 66.305,
+      "mean": 67.911875,
+      "q1": 63.035,
+      "q3": 72.35000000000001,
+      "min": 38.25,
+      "max": 95.13
+    },
+    {
+      "name": "Hearing Examiner",
+      "count": 5,
+      "median": 65.54,
+      "mean": 69.742,
+      "q1": 39.18,
+      "q3": 93.58,
+      "min": 38.25,
+      "max": 112.16
+    },
+    {
+      "name": "Human Resources",
+      "count": 89,
+      "median": 65.54,
+      "mean": 67.96573033707865,
+      "q1": 55.19,
+      "q3": 77.82,
+      "min": 22.48,
+      "max": 148.91
+    },
+    {
+      "name": "Sustainability and Environment",
+      "count": 58,
+      "median": 65.54,
+      "mean": 62.4589655172414,
+      "q1": 51.24,
+      "q3": 76.84,
+      "min": 22.56,
+      "max": 110.35
+    },
+    {
+      "name": "Construction and Inspections",
+      "count": 399,
+      "median": 64.3,
+      "mean": 65.38408521303256,
+      "q1": 55.19,
+      "q3": 77.83,
+      "min": 22.48,
+      "max": 110.06
+    },
+    {
+      "name": "Civil Service Commissions",
+      "count": 10,
+      "median": 64.25,
+      "mean": 68.304,
+      "q1": 58.472500000000004,
+      "q3": 72.91250000000001,
+      "min": 51.24,
+      "max": 110.35
+    },
+    {
+      "name": "Employees Retirement System",
+      "count": 37,
+      "median": 64.25,
+      "mean": 68.76594594594594,
+      "q1": 51.46,
+      "q3": 76.32,
+      "min": 27.67,
+      "max": 153.7
+    },
+    {
+      "name": "Office of Labor Standards",
+      "count": 31,
+      "median": 63.57,
+      "mean": 63.500645161290315,
+      "q1": 56.25,
+      "q3": 69.23,
+      "min": 41.31,
+      "max": 103.09
+    },
+    {
+      "name": "Community Police Commission",
+      "count": 8,
+      "median": 63.26,
+      "mean": 69.85875,
+      "q1": 59.89,
+      "q3": 71.89750000000001,
+      "min": 51.24,
+      "max": 117.46
+    },
+    {
+      "name": "Office of Economic Development and Special Events Office",
+      "count": 52,
+      "median": 62.66,
+      "mean": 63.291346153846156,
+      "q1": 50.33,
+      "q3": 70.93,
+      "min": 37.47,
+      "max": 113.96
+    },
+    {
+      "name": "Legislative Department",
+      "count": 100,
+      "median": 62.129999999999995,
+      "mean": 63.069000000000024,
+      "q1": 51.7775,
+      "q3": 79.53,
+      "min": 22.56,
+      "max": 102.97
+    },
+    {
+      "name": "Office of the Inspector General for Public Safety",
+      "count": 21,
+      "median": 60.93,
+      "mean": 64.08380952380952,
+      "q1": 56,
+      "q3": 65.68,
+      "min": 43.12,
+      "max": 117.46
+    },
+    {
+      "name": "Civil Rights Office",
+      "count": 36,
+      "median": 60.3,
+      "mean": 62.5158333333333,
+      "q1": 58.2025,
+      "q3": 67.36250000000001,
+      "min": 22.56,
+      "max": 108.72
+    },
+    {
+      "name": "Neighborhoods",
+      "count": 62,
+      "median": 59.995,
+      "mean": 61.11564516129032,
+      "q1": 54.6125,
+      "q3": 65.54,
+      "min": 39.18,
+      "max": 113.96
+    },
+    {
+      "name": "Seattle Department of Transportation",
+      "count": 1225,
+      "median": 58.57,
+      "mean": 59.139575510204075,
+      "q1": 41.92,
+      "q3": 72.73,
+      "min": 22.48,
+      "max": 153.7
+    },
+    {
+      "name": "Housing Office",
+      "count": 60,
+      "median": 58.51,
+      "mean": 62.02516666666668,
+      "q1": 54.2575,
+      "q3": 70.34,
+      "min": 36.89,
+      "max": 115.91
+    },
+    {
+      "name": "Office of the Employee Ombud",
+      "count": 7,
+      "median": 58.5,
+      "mean": 63.61285714285714,
+      "q1": 55,
+      "q3": 64.585,
+      "min": 46.43,
+      "max": 101.19
+    },
+    {
+      "name": "Immigration and Refugee Affairs",
+      "count": 13,
+      "median": 56.58,
+      "mean": 59.08692307692308,
+      "q1": 54.87,
+      "q3": 57.31,
+      "min": 48.31,
+      "max": 78
+    },
+    {
+      "name": "Education and Early Learning",
+      "count": 131,
+      "median": 56.23,
+      "mean": 59.58618320610688,
+      "q1": 49.08,
+      "q3": 65.54,
+      "min": 24.87,
+      "max": 122.25
+    },
+    {
+      "name": "Finance and Administrative Service",
+      "count": 569,
+      "median": 55.56,
+      "mean": 58.29121265377853,
+      "q1": 44.52,
+      "q3": 69.28,
+      "min": 22.48,
+      "max": 145.04
+    },
+    {
+      "name": "Seattle Public Utilities",
+      "count": 1607,
+      "median": 55.19,
+      "mean": 58.490429371499715,
+      "q1": 44.52,
+      "q3": 70.82,
+      "min": 22.48,
+      "max": 179.55
+    },
+    {
+      "name": "Seattle Fire Department",
+      "count": 1151,
+      "median": 55.06,
+      "mean": 56.74425716768028,
+      "q1": 51.46,
+      "q3": 60.36,
+      "min": 32.75,
+      "max": 179.55
+    },
+    {
+      "name": "Office of Arts and Culture",
+      "count": 58,
+      "median": 51.35,
+      "mean": 52.751206896551736,
+      "q1": 44.0775,
+      "q3": 58.8825,
+      "min": 27.67,
+      "max": 113.96
+    },
+    {
+      "name": "Seattle Municipal Courts",
+      "count": 226,
+      "median": 50,
+      "mean": 56.59592920353983,
+      "q1": 43.2,
+      "q3": 67.96,
+      "min": 34.94,
+      "max": 119.79
+    },
+    {
+      "name": "Community Safety and Communication Center",
+      "count": 192,
+      "median": 49.88,
+      "mean": 53.87328124999999,
+      "q1": 43.675,
+      "q3": 59.6125,
+      "min": 37.67,
+      "max": 125.78
+    },
+    {
+      "name": "Human Services",
+      "count": 722,
+      "median": 47.504999999999995,
+      "mean": 43.370013850415496,
+      "q1": 21.51,
+      "q3": 52.8625,
+      "min": 21.51,
+      "max": 130.31
+    },
+    {
+      "name": "Seattle Public Library",
+      "count": 654,
+      "median": 41.705,
+      "mean": 45.48507645259939,
+      "q1": 35.72,
+      "q3": 54.46,
+      "min": 26.46,
+      "max": 142.54
+    },
+    {
+      "name": "Seattle Center",
+      "count": 613,
+      "median": 41.69,
+      "mean": 41.887194127243056,
+      "q1": 31.97,
+      "q3": 45.05,
+      "min": 22.48,
+      "max": 130.27
+    },
+    {
+      "name": "Parks and Recreation Department",
+      "count": 2237,
+      "median": 33.47,
+      "mean": 37.127460885114,
+      "q1": 26.92,
+      "q3": 42.22,
+      "min": 21.51,
+      "max": 119.17
+    }
+  ],
+  "commonTitles": [
+    {
+      "name": "Lifeguard",
+      "count": 439,
+      "median": 26.92,
+      "mean": 26.947380410022777,
+      "q1": 26.92,
+      "q3": 26.92,
+      "min": 26.92,
+      "max": 30.28
+    },
+    {
+      "name": "Police Officer-Patrol-BWV",
+      "count": 375,
+      "median": 76.46,
+      "mean": 76.43336,
+      "q1": 76.46,
+      "q3": 76.46,
+      "min": 73.87,
+      "max": 76.46
+    },
+    {
+      "name": "Firefighter-90.46 Hrs",
+      "count": 374,
+      "median": 46.31,
+      "mean": 47.21983957219252,
+      "q1": 43.74,
+      "q3": 51.46,
+      "min": 41.16,
+      "max": 51.46
+    },
+    {
+      "name": "Information Technology Professional B BU",
+      "count": 343,
+      "median": 76.42,
+      "mean": 76.39749271137025,
+      "q1": 74.22999999999999,
+      "q3": 78.41,
+      "min": 55.49,
+      "max": 82.28
+    },
+    {
+      "name": "Maintenance Laborer",
+      "count": 324,
+      "median": 37.95,
+      "mean": 37.949999999999996,
+      "q1": 37.95,
+      "q3": 37.95,
+      "min": 37.95,
+      "max": 37.95
+    },
+    {
+      "name": "Recreation Attendant",
+      "count": 321,
+      "median": 26.92,
+      "mean": 27.949252336448602,
+      "q1": 26.92,
+      "q3": 26.92,
+      "min": 26.92,
+      "max": 40.31
+    },
+    {
+      "name": "Youth Employment Enrollee Summer",
+      "count": 243,
+      "median": 21.51,
+      "mean": 21.51,
+      "q1": 21.51,
+      "q3": 21.51,
+      "min": 21.51,
+      "max": 21.51
+    },
+    {
+      "name": "Laborer",
+      "count": 227,
+      "median": 31.97,
+      "mean": 32.38114537444933,
+      "q1": 31.97,
+      "q3": 32.385,
+      "min": 31.97,
+      "max": 33.98
+    },
+    {
+      "name": "Firefighter-Ap Driver C-90.46",
+      "count": 159,
+      "median": 55.06,
+      "mean": 55.06,
+      "q1": 55.06,
+      "q3": 55.06,
+      "min": 55.06,
+      "max": 55.06
+    },
+    {
+      "name": "Counselor - BU",
+      "count": 153,
+      "median": 50.42,
+      "mean": 49.09143790849673,
+      "q1": 48.58,
+      "q3": 50.42,
+      "min": 42.55,
+      "max": 50.42
+    },
+    {
+      "name": "Police Officer-BWV",
+      "count": 153,
+      "median": 67.15,
+      "mean": 67.55032679738562,
+      "q1": 64.73,
+      "q3": 70.46,
+      "min": 61.99,
+      "max": 75.35
+    },
+    {
+      "name": "Police Officer- Student",
+      "count": 151,
+      "median": 60.51,
+      "mean": 59.44682119205297,
+      "q1": 56.41,
+      "q3": 60.51,
+      "min": 56.41,
+      "max": 73.87
+    },
+    {
+      "name": "Civil Engineer,Senior",
+      "count": 145,
+      "median": 87.31,
+      "mean": 85.1753103448276,
+      "q1": 84.08,
+      "q3": 87.31,
+      "min": 74.99,
+      "max": 87.31
+    },
+    {
+      "name": "Library Associate II",
+      "count": 145,
+      "median": 35.72,
+      "mean": 34.45972413793103,
+      "q1": 34.01,
+      "q3": 35.72,
+      "min": 29.39,
+      "max": 35.72
+    },
+    {
+      "name": "Stage Technician",
+      "count": 144,
+      "median": 45.05,
+      "mean": 45.05,
+      "q1": 45.05,
+      "q3": 45.05,
+      "min": 45.05,
+      "max": 45.05
+    },
+    {
+      "name": "Executive 2",
+      "count": 124,
+      "median": 107.08,
+      "mean": 105.10516129032263,
+      "q1": 101.915,
+      "q3": 110.13,
+      "min": 85.54,
+      "max": 110.35
+    },
+    {
+      "name": "High School Intern",
+      "count": 122,
+      "median": 21.51,
+      "mean": 21.51,
+      "q1": 21.51,
+      "q3": 21.51,
+      "min": 21.51,
+      "max": 21.51
+    },
+    {
+      "name": "Recreation Leader",
+      "count": 118,
+      "median": 34.08,
+      "mean": 37.62,
+      "q1": 34.08,
+      "q3": 42.0625,
+      "min": 34.08,
+      "max": 45.64
+    },
+    {
+      "name": "Information Technology Professional A,Exempt",
+      "count": 117,
+      "median": 87.94,
+      "mean": 87.54068376068379,
+      "q1": 84.97,
+      "q3": 90.92,
+      "min": 76.24,
+      "max": 93.08
+    },
+    {
+      "name": "Capital Projects Coordinator,Senior",
+      "count": 114,
+      "median": 74.86,
+      "mean": 72.89315789473685,
+      "q1": 72.14,
+      "q3": 74.86,
+      "min": 64.17,
+      "max": 74.86
+    }
+  ]
+}

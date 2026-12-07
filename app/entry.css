@@ -1,0 +1,121 @@
+/* The question stays still until the reader chooses to enter. */
+.welcome-shell {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.welcome-masthead { flex: none; }
+.welcome-source { font-size: 12px; text-decoration: none; color: #627363; padding: 10px 0 10px 16px; }
+.welcome-source:hover { color: #214b38; }
+.welcome-source span { margin-left: 8px; }
+.welcome-story {
+  position: relative;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, 1fr);
+  align-items: center;
+  gap: 40px;
+  padding: clamp(44px, 7vh, 92px) 0;
+}
+.welcome-copy { position: relative; z-index: 1; }
+.welcome-copy .eyebrow { margin-bottom: 25px; }
+.welcome-copy h1 { font-size: clamp(48px, 6.2vw, 86px); line-height: 1.06; letter-spacing: -.045em; }
+.welcome-copy h1 em { color: #39644a; background: none; padding: 0; border-radius: 0; }
+.welcome-description { max-width: 440px; font-size: 15px; line-height: 1.8; color: #5b6f5f; margin: 26px 0 30px; }
+.welcome-enter {
+  display: inline-flex;
+  align-items: center;
+  gap: 38px;
+  min-height: 54px;
+  padding: 16px 23px;
+  border: 1px solid #2d513a;
+  border-radius: 6px;
+  background: #2d513a;
+  color: #f4f7ee;
+  font-size: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px #213b2510;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+.welcome-enter span { font-size: 19px; line-height: 1; transition: transform 160ms ease; }
+.welcome-enter:hover { background: #3b6246; box-shadow: 0 6px 16px #213b251a; }
+.welcome-enter:hover span { transform: translateX(4px); }
+.welcome-enter:active { background: #23432e; }
+.welcome-assurance { color: #718165; font-size: 10px; margin: 15px 0 0; line-height: 1.6; }
+.welcome-assurance span { margin: 0 7px; }
+.welcome-landmark { position: relative; display: grid; place-items: center; align-self: stretch; min-height: 390px; pointer-events: none; }
+.welcome-needle { position: relative; width: 100%; height: 100%; min-height: 390px; max-height: 550px; background: url('/seattle-space-needle-transparent.png') center / contain no-repeat; opacity: .72; }
+.welcome-landmark > span { position: absolute; bottom: -7px; color: #8a9a7b; font: 9px monospace; letter-spacing: 2px; }
+.welcome-bottom { padding: 22px 0 30px; border-top: 1px solid #d9dfd5; }
+.welcome-bottom > p { color: #65765e; font-size: 11px; margin: 0 0 20px; }
+.welcome-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; }
+.welcome-steps li { display: flex; gap: 12px; align-items: baseline; color: #52694c; font-size: 12px; line-height: 1.6; }
+.welcome-steps span { color: #8a9b7b; font: 10px monospace; }
+
+/* Native links preserve Back, keyboard navigation, and open-in-new-tab. */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: entry-leave 180ms ease-out both; }
+::view-transition-new(root) { animation: entry-reveal 360ms cubic-bezier(.2, .7, .25, 1) both; }
+@keyframes entry-leave { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes entry-reveal { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* The dashboard is mounted only after the reader activates the entry button. */
+.dashboard-stage { animation: entry-reveal 360ms cubic-bezier(.2, .7, .25, 1) both; }
+.welcome-enter { cursor: pointer; }
+@media (max-width: 940px) {
+  .welcome-story { grid-template-columns: minmax(0, 1.6fr) minmax(180px, 1fr); gap: 14px; }
+  .welcome-copy h1 { font-size: clamp(48px, 7.3vw, 70px); }
+  .welcome-steps { grid-template-columns: repeat(2, 1fr); gap: 14px 24px; }
+}
+@media (max-width: 560px) {
+  .welcome-masthead { padding: 22px 0; gap: 12px; }
+  .welcome-masthead .brand { font-size: 10px; letter-spacing: 1.2px; }
+  .welcome-masthead .brand span { margin: 0 5px; }
+  .welcome-source { font-size: 10px; white-space: nowrap; padding-left: 0; }
+  .welcome-source span { margin-left: 3px; }
+  .welcome-story { display: block; padding: 48px 0 44px; }
+  .welcome-copy .eyebrow { font-size: 9px; margin-bottom: 22px; }
+  .welcome-copy h1 { font-size: clamp(42px, 11.5vw, 60px); }
+  .welcome-description { max-width: 320px; font-size: 13px; margin: 24px 0; }
+  .welcome-enter { min-height: 52px; font-size: 13px; padding: 15px 19px; gap: 30px; }
+  .welcome-landmark { position: absolute; right: -16px; top: 18px; width: 160px; min-height: 270px; opacity: .16; }
+  .welcome-needle { height: 310px; min-height: 0; }
+  .welcome-landmark > span { display: none; }
+  .welcome-bottom { padding: 20px 0 24px; }
+  .welcome-bottom > p { font-size: 10px; margin-bottom: 16px; }
+  .welcome-steps { gap: 14px 12px; }
+  .welcome-steps li { font-size: 10px; gap: 8px; }
+  .welcome-steps span { font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  ::view-transition-old(root), ::view-transition-new(root), .dashboard-stage { animation: none; }
+  .welcome-enter, .welcome-enter span { transition: none; }
+  .welcome-enter:hover span { transform: none; }
+}
+
+/* A quiet, recurring light sweep draws attention to the entry action. */
+.welcome-enter { position: relative; overflow: hidden; isolation: isolate; }
+.welcome-enter::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0 auto 0 -50%;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, #ffffff08 20%, #ffffff2b 50%, #ffffff08 80%, transparent);
+  transform: translateX(0) skewX(-18deg);
+  opacity: 0;
+  animation: welcome-light-sweep 5s ease-in-out infinite;
+}
+.welcome-enter:hover::before, .welcome-enter:focus-visible::before { animation-play-state: paused; }
+@keyframes welcome-light-sweep {
+  0%, 8% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+  14% { opacity: 1; }
+  46% { opacity: 1; }
+  54%, 100% { transform: translateX(430%) skewX(-18deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .welcome-enter::before { animation: none; display: none; } }
+
+.welcome-enter{min-width:246px;max-width:100%;justify-content:space-between}
+.welcome-enter:disabled{cursor:wait;opacity:.85}
+.welcome-enter:disabled::before{animation-play-state:paused}
+.welcome-load-error{max-width:360px;color:#8b4938;font-size:12px;line-height:1.7;margin:12px 0 0}
